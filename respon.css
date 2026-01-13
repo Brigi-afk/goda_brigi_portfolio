@@ -1,0 +1,18 @@
+@media screen and (max-width: 900px){
+    .navul{
+        grid-template-columns: 1fr;
+    }
+    main{
+        width: 100%;
+        grid-template-columns: 
+        "h"
+        "n"
+        "as"
+        "ar"
+        "f";
+    }
+    img{
+        width: 100%;
+        height: auto;
+    }
+}

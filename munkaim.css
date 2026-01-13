@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(kepek/american-tribe-4d-ultra-hd-4xyly4999jk9zhxj.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "h"
+    "n"
+    "ar"
+    "f";
+    margin: auto;
+    width: 80%;
+}
+
+header{
+    grid-area: h;
+    border-radius: 15px 15px 0px 0px;
+    border: 1px solid rgba(98, 10, 121, 0.3);
+    backdrop-filter: blur(6px);
+    text-align: center;
+}
+
+nav{
+    grid-area: n;
+    border: 1px solid rgba(98, 10, 121, 0.3);
+    border-radius: 0px 0px 15px 15px;
+    backdrop-filter: blur(6px);
+    text-align: center;
+}
+
+nav ul{
+    padding: 5px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    
+}
+
+nav a:link{
+    text-decoration: none;
+    color: blueviolet;
+}
+
+nav ul li{
+    list-style-type: none;
+}
+
+nav a:hover{
+    border: 1px solid transparent;
+    background-color: rgba(86, 50, 95, 0.6);
+    color: rgb(162, 160, 228);
+    border-radius: 10px 10px 10px 10px;
+    padding: 5px;
+}
+
+article{
+    grid-area: ar;
+}
+
+footer{
+    grid-area: f;
+}
+

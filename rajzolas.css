@@ -1,0 +1,90 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(kepek/6796108.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    grid-template-areas: 
+    "h h"
+    "n n"
+    "ar ar"
+    "f f";
+    width: 80%;
+    margin: auto;
+}
+
+header{
+    grid-area: h;
+    border-radius: 15px 15px 0px 0px;
+    border: 1px solid rgba(98, 10, 121, 0.3);
+    backdrop-filter: blur(6px);
+}
+
+header h1{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+}
+
+nav{
+    grid-area: n;
+    border: 1px solid rgba(98, 10, 121, 0.3);
+    border-radius: 0px 0px 15px 15px;
+    backdrop-filter: blur(6px);
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 5px;
+    margin-bottom: 5px;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    
+}
+
+nav a:link{
+    text-decoration: none;
+    color: rgb(196, 192, 161);
+}
+
+nav ul li{
+    list-style-type: none;
+}
+
+nav a:hover{
+    border: 1px solid transparent;
+    background-color: rgba(69, 58, 71, 0.6);
+    color: rgb(162, 160, 228);
+    border-radius: 10px 10px 10px 10px;
+    padding: 5px;
+}
+
+article{
+    grid-area: ar;
+}
+
+.rajzaim{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.rajzok img{
+    max-width: 100%;
+    margin: auto;
+    border: 1px solid rgba(98, 10, 121, 0.3);
+    border-radius: 15px 15px 15px 15px;
+    backdrop-filter: blur(6px);
+    
+}

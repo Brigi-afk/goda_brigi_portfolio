@@ -1,0 +1,148 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(kepek/wallpaper.kep.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    grid-template-areas: 
+    "h h"
+    "n n"
+    "as ar"
+    "f f";
+    width: 80%;
+    margin: auto;
+}
+
+header{
+    grid-area: h;
+    border-radius: 15px 15px 0px 0px;
+    border: 1px solid rgba(98, 10, 121, 0.3);
+    backdrop-filter: blur(6px);
+}
+
+header h1{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+}
+
+nav{
+    grid-area: n;
+    border: 1px solid rgba(98, 10, 121, 0.3);
+    border-radius: 0px 0px 15px 15px;
+    backdrop-filter: blur(6px);
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 5px;
+    margin-bottom: 5px;
+    text-align: center;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+nav a:link{
+    text-decoration: none;
+    color: blueviolet;
+}
+
+nav ul li{
+    list-style-type: none;
+}
+
+nav a:hover{
+    border: 1px solid transparent;
+    background-color: rgba(86, 50, 95, 0.6);
+    color: rgb(162, 160, 228);
+    border-radius: 10px 10px 10px 10px;
+    padding: 5px;
+}
+
+aside{
+    grid-area: as;
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid transparent;
+    background-color: rgba(86, 50, 95, 0.6);
+    backdrop-filter: blur(4px);
+    border-radius: 15px 15px 15px 15px;
+    margin: auto;
+    text-align: center;
+}
+
+aside img{
+    width: 60%;
+    border: 1px solid transparent;
+    border-radius: 15px 15px 15px 15px;
+    
+}
+
+aside p{
+    font-size: 20px;
+}
+
+table{
+    border-collapse: collapse;
+    width: 90%;
+    border: 1px solid transparent;
+    border-radius: 15px 15px 15px 15px;
+    background-color: rgba(86, 50, 95, 0.6);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+article{
+    grid: ar;
+    margin-left: 10px;
+}
+
+th{
+    font-size: 25px;
+}
+
+tr{
+    font-size: 20px;
+}
+
+td a:link{
+    text-decoration: none;
+}
+
+td a{
+    color: black;
+}
+
+td a:hover{
+    border: 1px solid transparent;
+    background-color: rgba(86, 50, 95, 0.6);
+    color: rgb(162, 160, 228);
+    border-radius: 10px 10px 10px 10px;
+    padding: 5px;
+}
+
+td li{
+    list-style-type: none;
+    padding: 2px;
+}
+
+footer{
+    grid-area: f;
+    border-radius: 10px 10px 10px 10px;
+    border: 1px solid rgba(81, 16, 98, 0.3);
+    backdrop-filter: blur(6px);
+    padding: 5px;
+    text-align: center;
+    margin: 5px;
+}
+
